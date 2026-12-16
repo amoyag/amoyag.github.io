@@ -14,7 +14,9 @@ Curso **2026–27**. Estructura, propiedades y función de proteínas y ácidos 
 
 ## Evaluación
 
-Examen final 70 %, informes de prácticas 15 %, cuestionarios 10 % y caso estructural 5 %. Los cuestionarios cuentan por completarlos en plazo, no por su puntuación.
+Examen final 70 %, informes de prácticas 15 %, cuestionarios 10 % y ficha del caso estructural 5 %. Los cuestionarios cuentan por completarlos en plazo, no por su puntuación.
+
+**Exámenes ordinarios pendientes del curso 2026–27:** no se preguntará por vuestra ficha ni por la molécula asignada. El caso estructural se califica por separado (5 %), y su entrega no es requisito para responder a todo el examen.
 
 [Criterios de evaluación](/teaching/emm-guia-evaluacion). Cuestionarios y entregas: Campus Virtual de la UMA.
 

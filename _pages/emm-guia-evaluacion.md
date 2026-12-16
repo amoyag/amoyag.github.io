@@ -13,9 +13,11 @@ Curso 2026–27 · Grado en Bioquímica · Actualizado el 14 de octubre de 2026.
 | Examen final | 70 % |
 | Informes de prácticas | 15 % |
 | Cuestionarios de evaluación continua | 10 % |
-| Caso estructural individual | 5 % |
+| Ficha individual del caso estructural (fuera del examen) | 5 % |
 
 Se necesita al menos **3/10 en el examen** para aplicar la evaluación continua. Las notas de prácticas, cuestionarios y caso se conservan en las dos convocatorias ordinarias. En segunda ordinaria se puede solicitar evaluación única al 100 % del examen al coordinador con al menos cuatro días de antelación. En extraordinarias la evaluación corresponde al examen.
+
+**Exámenes ordinarios pendientes del curso 2026–27.** No habrá preguntas sobre vuestra ficha del caso estructural ni sobre la molécula que se os asignó. La ficha se evalúa por separado y vale el **5 % de la nota final**. Si no la habéis entregado, eso solo afecta a ese componente: el examen se puede responder íntegramente sin la ficha.
 
 ## Cuestionarios
 
